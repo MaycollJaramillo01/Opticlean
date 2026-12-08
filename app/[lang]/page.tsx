@@ -5,7 +5,8 @@ import { getDict, hasLocale } from "@/lib/i18n.ts";
 import { listItems } from "@/lib/catalog.ts";
 import { site } from "@/content/site.ts";
 import { pageMeta } from "@/lib/seo.tsx";
-import { HeroLineup, ProductCard } from "@/components/HomeParts.tsx";
+import { ProductCard } from "@/components/HomeParts.tsx";
+import { IconCheck } from "@/components/Icons.tsx";
 import { ContactForm } from "@/components/Forms.tsx";
 import { WaLink, TelLink } from "@/components/WaLink.tsx";
 import { IconArrow } from "@/components/Icons.tsx";
@@ -18,28 +19,55 @@ export async function generateMetadata({ params }: PageProps<"/[lang]">) {
   return pageMeta(lang, "", d.home.metaTitle, d.home.metaDescription);
 }
 
-// The line-up order on the arc; pink starts in front.
-const LINEUP = ["green", "sky", "pink", "lavender", "orange", "pump"];
-
 export default async function Home({ params }: PageProps<"/[lang]">) {
   const { lang } = await params;
   if (!hasLocale(lang)) notFound();
   const d = getDict(lang);
   const h = d.home;
   const items = listItems(lang);
-  const rank = (slug: string) => { const i = LINEUP.findIndex((k) => slug.includes(k)); return i < 0 ? 99 : i; };
-  const lineup = [...items].sort((a, b) => rank(a.slug) - rank(b.slug));
   const photos = [
     { src: "pallets-warehouse", w: 1600, h: 2133 },
     { src: "pallets-yard", w: 1200, h: 1600 },
     { src: "video", w: 480, h: 790 },
     { src: "pumps-box", w: 736, h: 731 },
-    { src: "bucket-wall", w: 2000, h: 1159 },
   ];
 
   return (
     <>
-      <HeroLineup items={lineup} dict={d} lang={lang} start={2} />
+      {/* Hero: the real wall of Opticlean buckets, the title, two ways to start, and every colour one tap away */}
+      <section className="hero" aria-labelledby="hero-title">
+        <div className="hero__media">
+          <Image src="/img/bucket-wall.webp" alt={h.aboutTiles[4].alt} fill priority sizes="100vw" />
+        </div>
+        <div className="wrap hero__inner">
+          <div className="hero__text">
+            <h1 id="hero-title" className="hero__title enter">{h.heroTitle}</h1>
+            <p className="hero__lead enter" style={{ "--i": 1 } as React.CSSProperties}>{h.heroText}</p>
+            <div className="hero__actions enter" style={{ "--i": 2 } as React.CSSProperties}>
+              <Link className="btn btn--white" href={`/${lang}/shop`}>{h.heroPrimary}</Link>
+              <WaLink message={d.wa.generic} params={{ location: "hero", request_type: "general" }}>{h.heroSecondary}</WaLink>
+            </div>
+            <nav className="hero__chips enter" style={{ "--i": 3 } as React.CSSProperties} aria-labelledby="chips-title">
+              <h2 id="chips-title">{h.chipsLabel}</h2>
+              <ul role="list">
+                {items.map((p) => (
+                  <li key={p.id}>
+                    <Link href={`/${lang}/product/${p.slug}`}>
+                      <Image src={p.image} alt="" width={96} height={96} />
+                      {p.colorLabel ?? h.pumpChip}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          </div>
+        </div>
+        <div className="hero__band">
+          <ul className="wrap hero__facts" role="list">
+            {h.heroFacts.map((f) => <li key={f}><IconCheck /> {f}</li>)}
+          </ul>
+        </div>
+      </section>
 
       {/* Products: every product, with its price line and both ways to order */}
       <section className="section wrap" aria-labelledby="products-title">

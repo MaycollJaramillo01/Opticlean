@@ -319,5 +319,5 @@ button { cursor: pointer; }
   .drawer, .toast, .btn, .arrow-link svg { transition-property: opacity, visibility, background-color !important; }
   .drawer--right, .drawer--left { transform: none; opacity: 0; }
   .drawer.is-open { opacity: 1; }
-  .t-toast, .t-swap { transition: none !important; animation: none !important; filter: none; }
+  .t-toast { transition: none !important; animation: none !important; filter: none; }
 }
