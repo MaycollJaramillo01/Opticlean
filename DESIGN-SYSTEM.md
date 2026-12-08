@@ -4,9 +4,7 @@ v1 (editorial "specimen catalogue", pastel fields) was rejected by the owner. v2
 
 Skills used: design-taste-frontend (direction "The object, large", seed 561247627, hero "Line-up on an arc"), ux-designer, transitions-dev, seo. No Astryx.
 
-**The idea:** the bucket colours are the store. The hero is the bucket line-up: the bucket in front is the one you order, and the whole hero takes that bucket's deep colour.
-
-**The live thing:** the hero line-up. Drag, swipe, click a bucket or use the arrow keys; the name, the "Request price via WhatsApp" message and "Add to Cart" follow the bucket in front (`components/HomeParts.tsx` → `HeroLineup`). Without script it still shows, centred on pink.
+**Hero (v2.1, owner choice "full-width real photo"):** the real photo of the wall of Opticlean buckets runs full width with a neutral scrim on the left; on it the title, the sentence, two big buttons (Shop Products, Order via WhatsApp) and a "Shop by colour" row of links to every product. On phones the photo sits on top and the text on plum below. The earlier colour line-up was dropped (owner: looked empty).
 
 Deliberate departures from the dealt sheet, for the owner's "clear store" brief:
 - Scroll scenes (pinned statements, postcard footer) were dropped; sections are plain store sections.
@@ -42,4 +40,4 @@ One family, Plus Jakarta Sans, five sizes: small 14–15, body 17–19, lead 20�
 
 ## Motion (transitions.dev tokens)
 
-Entrances: parts of each section rise 24px with opacity, staggered 80ms. Hero line-up 450ms smooth-out. Toast (transitions.dev 22), cart badge bounce (03), hero name text swap soft (34). All under `prefers-reduced-motion`.
+Entrances: parts of each section rise 24px with opacity, staggered 80ms. Hero line-up 450ms smooth-out. Toast (transitions.dev 22), cart badge bounce (03). All under `prefers-reduced-motion`.
