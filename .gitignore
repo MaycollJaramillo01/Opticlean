@@ -19,3 +19,5 @@ qa/screenshots/
 qa/results.json
 .taste-skill/insp*/
 .vercel
+.env*
+!.env.example
