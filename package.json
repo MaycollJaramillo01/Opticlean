@@ -1,0 +1,28 @@
+{
+  "name": "opticlean-storefront",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "images": "node scripts/build-images.mjs",
+    "test": "node --test tests/",
+    "test:e2e": "playwright test",
+    "cutouts": "node scripts/build-cutouts.mjs"
+  },
+  "dependencies": {
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "1.65.2",
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "sharp": "0.35.6",
+    "typescript": "5.9.3"
+  }
+}

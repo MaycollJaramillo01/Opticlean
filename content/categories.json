@@ -1,0 +1,63 @@
+[
+  {
+    "slug": "laundry-care",
+    "name": { "en": "Laundry Care", "es": "Cuidado de la ropa" },
+    "description": {
+      "en": "Liquids in 5-gallon buckets for washing at home, in laundromats and for cleaning crews.",
+      "es": "Líquidos en cubetas de 5 galones para lavar en casa, en lavanderías y para equipos de limpieza."
+    },
+    "color": "pink",
+    "image": "/img/p-bucket-pink.webp",
+    "provisional": true
+  },
+  {
+    "slug": "general-surface-cleaning",
+    "name": { "en": "General Surface Cleaning", "es": "Limpieza de superficies" },
+    "description": {
+      "en": "Cleaners for floors, counters and everyday surfaces.",
+      "es": "Limpiadores para pisos, cubiertas y superficies de uso diario."
+    },
+    "color": "sky",
+    "image": null
+  },
+  {
+    "slug": "kitchen-dishwashing",
+    "name": { "en": "Kitchen & Dishwashing", "es": "Cocina y lavatrastes" },
+    "description": {
+      "en": "Products for dishes and kitchen cleaning.",
+      "es": "Productos para trastes y limpieza de cocina."
+    },
+    "color": "green",
+    "image": null
+  },
+  {
+    "slug": "air-fresheners",
+    "name": { "en": "Air Fresheners", "es": "Aromatizantes" },
+    "description": {
+      "en": "Fragrances for homes, offices and businesses.",
+      "es": "Aromas para hogares, oficinas y negocios."
+    },
+    "color": "lilac",
+    "image": null
+  },
+  {
+    "slug": "personal-care",
+    "name": { "en": "Personal Care", "es": "Cuidado personal" },
+    "description": {
+      "en": "Personal care products sold in bulk.",
+      "es": "Productos de cuidado personal a granel."
+    },
+    "color": "orange",
+    "image": null
+  },
+  {
+    "slug": "specialized-products",
+    "name": { "en": "Specialized Products", "es": "Productos especializados" },
+    "description": {
+      "en": "Dispensers and products for specific jobs.",
+      "es": "Dispensadores y productos para trabajos específicos."
+    },
+    "color": "lilac",
+    "image": "/img/p-bucket-orange-pump.webp"
+  }
+]

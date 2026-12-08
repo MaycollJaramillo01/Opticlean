@@ -1,0 +1,23 @@
+[
+  {
+    "id": "example-season",
+    "active": false,
+    "start": "2027-03-01",
+    "end": "2027-03-31",
+    "image": "/img/bucket-wall.webp",
+    "title": {
+      "en": "Spring stock is in",
+      "es": "Ya llegó el surtido de primavera"
+    },
+    "text": {
+      "en": "Replace this text with an approved promotion before activating it.",
+      "es": "Reemplaza este texto con una promoción aprobada antes de activarla."
+    },
+    "cta": {
+      "en": "Ask on WhatsApp",
+      "es": "Preguntar por WhatsApp"
+    },
+    "product": null,
+    "category": "laundry-care"
+  }
+]

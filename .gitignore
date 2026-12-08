@@ -1,0 +1,21 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+*.tsbuildinfo
+next-env.d.ts
+qa/test-results/
+.taste-skill/inspect/
+.taste-skill/before/
+.taste-skill/after/
+
+# Raw client photos (one shows a customer's name, some carry third-party brand names). The site serves public/img.
+assets/img/
+# Regenerable QA output: full Lighthouse reports, full-page screenshots, inspector captures
+qa/lighthouse/*.json
+qa/lighthouse-v2/*.json
+qa/screenshots/
+qa/results.json
+.taste-skill/insp*/
+.vercel

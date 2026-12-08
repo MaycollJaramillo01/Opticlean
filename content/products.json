@@ -1,0 +1,611 @@
+[
+  {
+    "id": "pink",
+    "slug": "pink-5-gallon-bucket",
+    "sku": null,
+    "name": {
+      "en": "Pink 5-gallon bucket",
+      "es": "Cubeta rosa de 5 galones"
+    },
+    "summary": {
+      "en": "Cleaning liquid in a pink 5-gallon bucket.",
+      "es": "Líquido de limpieza en cubeta rosa de 5 galones."
+    },
+    "description": {
+      "en": "A 5-gallon bucket from Opticlean's pink line. Ask us on WhatsApp for the formula, scent and recommended use, and we'll confirm the price before you pay. We answer in English and Spanish.",
+      "es": "Una cubeta de 5 galones de la línea rosa de Opticlean. Pregúntanos por WhatsApp la fórmula, el aroma y el uso recomendado, y te confirmamos el precio antes de que pagues. Atendemos en español e inglés."
+    },
+    "category": "laundry-care",
+    "color": "pink",
+    "bucketColor": {
+      "en": "Pink",
+      "es": "Rosa"
+    },
+    "images": [
+      {
+        "src": "/img/p-bucket-pink.webp",
+        "alt": {
+          "en": "Pink 5-gallon bucket with white handle",
+          "es": "Cubeta rosa de 5 galones con asa blanca"
+        }
+      }
+    ],
+    "variants": [
+      {
+        "id": "standard",
+        "label": null,
+        "size": {
+          "en": "5 gal (18.9 L)",
+          "es": "5 gal (18.9 L)"
+        },
+        "image": 0,
+        "price": null
+      }
+    ],
+    "price": null,
+    "currency": "USD",
+    "availability": "ask",
+    "featured": true,
+    "active": true,
+    "features": {
+      "en": [
+        "5-gallon (18.9 L) plastic bucket",
+        "Carry handle",
+        "Snap-on lid with a capped pour opening"
+      ],
+      "es": [
+        "Cubeta de plástico de 5 galones (18.9 L)",
+        "Asa para cargar",
+        "Tapa a presión con abertura de vertido con tapón"
+      ]
+    },
+    "usage": {
+      "en": [],
+      "es": []
+    },
+    "safety": {
+      "en": [
+        "Printed on the bucket: children can fall into buckets and drown. Keep children away from buckets with even a small amount of liquid.",
+        "Ask Opticlean for the product's Safety Data Sheet (SDS) and follow the label on your order."
+      ],
+      "es": [
+        "Impreso en la cubeta: los niños pueden caerse dentro de una cubeta y ahogarse. Mantén a los niños lejos de las cubetas aunque tengan poco líquido.",
+        "Pide a Opticlean la hoja de datos de seguridad (SDS) del producto y sigue la etiqueta de tu pedido."
+      ]
+    },
+    "related": [
+      "bucket-pump-dispenser",
+      "sky-blue-5-gallon-bucket",
+      "lavender-5-gallon-bucket"
+    ],
+    "pending": [
+      "name",
+      "formula",
+      "scent",
+      "use",
+      "price",
+      "availability",
+      "category"
+    ],
+    "seo": {
+      "title": {
+        "en": "Pink 5-Gallon Bucket | Opticlean San Antonio",
+        "es": "Cubeta rosa de 5 galones | Opticlean San Antonio"
+      },
+      "description": {
+        "en": "Pink 5-gallon bucket of cleaning liquid from Opticlean, San Antonio, TX. Request the price and order on WhatsApp, retail or wholesale.",
+        "es": "Cubeta rosa de 5 galones con líquido de limpieza de Opticlean, San Antonio, TX. Consulta el precio y pide por WhatsApp, al menudeo o mayoreo."
+      }
+    }
+  },
+  {
+    "id": "sky-blue",
+    "slug": "sky-blue-5-gallon-bucket",
+    "sku": null,
+    "name": {
+      "en": "Sky blue 5-gallon bucket",
+      "es": "Cubeta azul cielo de 5 galones"
+    },
+    "summary": {
+      "en": "Cleaning liquid in a sky blue 5-gallon bucket.",
+      "es": "Líquido de limpieza en cubeta azul cielo de 5 galones."
+    },
+    "description": {
+      "en": "A 5-gallon bucket from Opticlean's sky blue line. Ask us on WhatsApp for the formula, scent and recommended use, and we'll confirm the price before you pay. We answer in English and Spanish.",
+      "es": "Una cubeta de 5 galones de la línea azul cielo de Opticlean. Pregúntanos por WhatsApp la fórmula, el aroma y el uso recomendado, y te confirmamos el precio antes de que pagues. Atendemos en español e inglés."
+    },
+    "category": "laundry-care",
+    "color": "sky",
+    "bucketColor": {
+      "en": "Sky blue",
+      "es": "Azul cielo"
+    },
+    "images": [
+      {
+        "src": "/img/p-bucket-sky.webp",
+        "alt": {
+          "en": "Sky blue 5-gallon bucket with white handle",
+          "es": "Cubeta azul cielo de 5 galones con asa blanca"
+        }
+      }
+    ],
+    "variants": [
+      {
+        "id": "standard",
+        "label": null,
+        "size": {
+          "en": "5 gal (18.9 L)",
+          "es": "5 gal (18.9 L)"
+        },
+        "image": 0,
+        "price": null
+      }
+    ],
+    "price": null,
+    "currency": "USD",
+    "availability": "ask",
+    "featured": true,
+    "active": true,
+    "features": {
+      "en": [
+        "5-gallon (18.9 L) plastic bucket",
+        "Carry handle",
+        "Snap-on lid with a capped pour opening"
+      ],
+      "es": [
+        "Cubeta de plástico de 5 galones (18.9 L)",
+        "Asa para cargar",
+        "Tapa a presión con abertura de vertido con tapón"
+      ]
+    },
+    "usage": {
+      "en": [],
+      "es": []
+    },
+    "safety": {
+      "en": [
+        "Printed on the bucket: children can fall into buckets and drown. Keep children away from buckets with even a small amount of liquid.",
+        "Ask Opticlean for the product's Safety Data Sheet (SDS) and follow the label on your order."
+      ],
+      "es": [
+        "Impreso en la cubeta: los niños pueden caerse dentro de una cubeta y ahogarse. Mantén a los niños lejos de las cubetas aunque tengan poco líquido.",
+        "Pide a Opticlean la hoja de datos de seguridad (SDS) del producto y sigue la etiqueta de tu pedido."
+      ]
+    },
+    "related": [
+      "bucket-pump-dispenser",
+      "pink-5-gallon-bucket",
+      "lavender-5-gallon-bucket"
+    ],
+    "pending": [
+      "name",
+      "formula",
+      "scent",
+      "use",
+      "price",
+      "availability",
+      "category"
+    ],
+    "seo": {
+      "title": {
+        "en": "Sky blue 5-Gallon Bucket | Opticlean San Antonio",
+        "es": "Cubeta azul cielo de 5 galones | Opticlean San Antonio"
+      },
+      "description": {
+        "en": "Sky blue 5-gallon bucket of cleaning liquid from Opticlean, San Antonio, TX. Request the price and order on WhatsApp, retail or wholesale.",
+        "es": "Cubeta azul cielo de 5 galones con líquido de limpieza de Opticlean, San Antonio, TX. Consulta el precio y pide por WhatsApp, al menudeo o mayoreo."
+      }
+    }
+  },
+  {
+    "id": "lavender",
+    "slug": "lavender-5-gallon-bucket",
+    "sku": null,
+    "name": {
+      "en": "Lavender 5-gallon bucket",
+      "es": "Cubeta lavanda de 5 galones"
+    },
+    "summary": {
+      "en": "Cleaning liquid in a lavender 5-gallon bucket.",
+      "es": "Líquido de limpieza en cubeta lavanda de 5 galones."
+    },
+    "description": {
+      "en": "A 5-gallon bucket from Opticlean's lavender line. Ask us on WhatsApp for the formula, scent and recommended use, and we'll confirm the price before you pay. We answer in English and Spanish.",
+      "es": "Una cubeta de 5 galones de la línea lavanda de Opticlean. Pregúntanos por WhatsApp la fórmula, el aroma y el uso recomendado, y te confirmamos el precio antes de que pagues. Atendemos en español e inglés."
+    },
+    "category": "laundry-care",
+    "color": "lilac",
+    "bucketColor": {
+      "en": "Lavender",
+      "es": "Lavanda"
+    },
+    "images": [
+      {
+        "src": "/img/p-bucket-lavender.webp",
+        "alt": {
+          "en": "Lavender 5-gallon bucket with white handle",
+          "es": "Cubeta lavanda de 5 galones con asa blanca"
+        }
+      }
+    ],
+    "variants": [
+      {
+        "id": "standard",
+        "label": null,
+        "size": {
+          "en": "5 gal (18.9 L)",
+          "es": "5 gal (18.9 L)"
+        },
+        "image": 0,
+        "price": null
+      }
+    ],
+    "price": null,
+    "currency": "USD",
+    "availability": "ask",
+    "featured": true,
+    "active": true,
+    "features": {
+      "en": [
+        "5-gallon (18.9 L) plastic bucket",
+        "Carry handle",
+        "Snap-on lid with a capped pour opening"
+      ],
+      "es": [
+        "Cubeta de plástico de 5 galones (18.9 L)",
+        "Asa para cargar",
+        "Tapa a presión con abertura de vertido con tapón"
+      ]
+    },
+    "usage": {
+      "en": [],
+      "es": []
+    },
+    "safety": {
+      "en": [
+        "Printed on the bucket: children can fall into buckets and drown. Keep children away from buckets with even a small amount of liquid.",
+        "Ask Opticlean for the product's Safety Data Sheet (SDS) and follow the label on your order."
+      ],
+      "es": [
+        "Impreso en la cubeta: los niños pueden caerse dentro de una cubeta y ahogarse. Mantén a los niños lejos de las cubetas aunque tengan poco líquido.",
+        "Pide a Opticlean la hoja de datos de seguridad (SDS) del producto y sigue la etiqueta de tu pedido."
+      ]
+    },
+    "related": [
+      "bucket-pump-dispenser",
+      "pink-5-gallon-bucket",
+      "sky-blue-5-gallon-bucket"
+    ],
+    "pending": [
+      "name",
+      "formula",
+      "scent",
+      "use",
+      "price",
+      "availability",
+      "category"
+    ],
+    "seo": {
+      "title": {
+        "en": "Lavender 5-Gallon Bucket | Opticlean San Antonio",
+        "es": "Cubeta lavanda de 5 galones | Opticlean San Antonio"
+      },
+      "description": {
+        "en": "Lavender 5-gallon bucket of cleaning liquid from Opticlean, San Antonio, TX. Request the price and order on WhatsApp, retail or wholesale.",
+        "es": "Cubeta lavanda de 5 galones con líquido de limpieza de Opticlean, San Antonio, TX. Consulta el precio y pide por WhatsApp, al menudeo o mayoreo."
+      }
+    }
+  },
+  {
+    "id": "green",
+    "slug": "green-5-gallon-bucket",
+    "sku": null,
+    "name": {
+      "en": "Green 5-gallon bucket",
+      "es": "Cubeta verde de 5 galones"
+    },
+    "summary": {
+      "en": "Cleaning liquid in a green 5-gallon bucket.",
+      "es": "Líquido de limpieza en cubeta verde de 5 galones."
+    },
+    "description": {
+      "en": "A 5-gallon bucket from Opticlean's green line. Ask us on WhatsApp for the formula, scent and recommended use, and we'll confirm the price before you pay. We answer in English and Spanish.",
+      "es": "Una cubeta de 5 galones de la línea verde de Opticlean. Pregúntanos por WhatsApp la fórmula, el aroma y el uso recomendado, y te confirmamos el precio antes de que pagues. Atendemos en español e inglés."
+    },
+    "category": "laundry-care",
+    "color": "green",
+    "bucketColor": {
+      "en": "Green",
+      "es": "Verde"
+    },
+    "images": [
+      {
+        "src": "/img/p-bucket-green-bluelid.webp",
+        "alt": {
+          "en": "Green 5-gallon bucket with a blue lid",
+          "es": "Cubeta verde de 5 galones con tapa azul"
+        }
+      },
+      {
+        "src": "/img/p-bucket-green.webp",
+        "alt": {
+          "en": "Green 5-gallon bucket with a green lid",
+          "es": "Cubeta verde de 5 galones con tapa verde"
+        }
+      }
+    ],
+    "variants": [
+      {
+        "id": "blue-lid",
+        "label": {
+          "en": "Blue lid",
+          "es": "Tapa azul"
+        },
+        "size": {
+          "en": "5 gal (18.9 L)",
+          "es": "5 gal (18.9 L)"
+        },
+        "image": 0,
+        "price": null
+      },
+      {
+        "id": "green-lid",
+        "label": {
+          "en": "Green lid",
+          "es": "Tapa verde"
+        },
+        "size": {
+          "en": "5 gal (18.9 L)",
+          "es": "5 gal (18.9 L)"
+        },
+        "image": 1,
+        "price": null
+      }
+    ],
+    "price": null,
+    "currency": "USD",
+    "availability": "ask",
+    "featured": true,
+    "active": true,
+    "features": {
+      "en": [
+        "5-gallon (18.9 L) plastic bucket",
+        "Carry handle",
+        "Snap-on lid with a capped pour opening"
+      ],
+      "es": [
+        "Cubeta de plástico de 5 galones (18.9 L)",
+        "Asa para cargar",
+        "Tapa a presión con abertura de vertido con tapón"
+      ]
+    },
+    "usage": {
+      "en": [],
+      "es": []
+    },
+    "safety": {
+      "en": [
+        "Printed on the bucket: children can fall into buckets and drown. Keep children away from buckets with even a small amount of liquid.",
+        "Ask Opticlean for the product's Safety Data Sheet (SDS) and follow the label on your order."
+      ],
+      "es": [
+        "Impreso en la cubeta: los niños pueden caerse dentro de una cubeta y ahogarse. Mantén a los niños lejos de las cubetas aunque tengan poco líquido.",
+        "Pide a Opticlean la hoja de datos de seguridad (SDS) del producto y sigue la etiqueta de tu pedido."
+      ]
+    },
+    "related": [
+      "bucket-pump-dispenser",
+      "pink-5-gallon-bucket",
+      "sky-blue-5-gallon-bucket"
+    ],
+    "pending": [
+      "name",
+      "formula",
+      "scent",
+      "use",
+      "price",
+      "availability",
+      "category"
+    ],
+    "seo": {
+      "title": {
+        "en": "Green 5-Gallon Bucket | Opticlean San Antonio",
+        "es": "Cubeta verde de 5 galones | Opticlean San Antonio"
+      },
+      "description": {
+        "en": "Green 5-gallon bucket of cleaning liquid from Opticlean, San Antonio, TX. Request the price and order on WhatsApp, retail or wholesale.",
+        "es": "Cubeta verde de 5 galones con líquido de limpieza de Opticlean, San Antonio, TX. Consulta el precio y pide por WhatsApp, al menudeo o mayoreo."
+      }
+    }
+  },
+  {
+    "id": "orange",
+    "slug": "orange-5-gallon-bucket",
+    "sku": null,
+    "name": {
+      "en": "Orange 5-gallon bucket",
+      "es": "Cubeta naranja de 5 galones"
+    },
+    "summary": {
+      "en": "Cleaning liquid in a orange 5-gallon bucket.",
+      "es": "Líquido de limpieza en cubeta naranja de 5 galones."
+    },
+    "description": {
+      "en": "A 5-gallon bucket from Opticlean's orange line. Ask us on WhatsApp for the formula, scent and recommended use, and we'll confirm the price before you pay. We answer in English and Spanish.",
+      "es": "Una cubeta de 5 galones de la línea naranja de Opticlean. Pregúntanos por WhatsApp la fórmula, el aroma y el uso recomendado, y te confirmamos el precio antes de que pagues. Atendemos en español e inglés."
+    },
+    "category": "laundry-care",
+    "color": "orange",
+    "bucketColor": {
+      "en": "Orange",
+      "es": "Naranja"
+    },
+    "images": [
+      {
+        "src": "/img/p-bucket-orange.webp",
+        "alt": {
+          "en": "Orange 5-gallon bucket with a dark blue lid",
+          "es": "Cubeta naranja de 5 galones con tapa azul marino"
+        }
+      }
+    ],
+    "variants": [
+      {
+        "id": "standard",
+        "label": null,
+        "size": {
+          "en": "5 gal (18.9 L)",
+          "es": "5 gal (18.9 L)"
+        },
+        "image": 0,
+        "price": null
+      }
+    ],
+    "price": null,
+    "currency": "USD",
+    "availability": "ask",
+    "featured": true,
+    "active": true,
+    "features": {
+      "en": [
+        "5-gallon (18.9 L) plastic bucket",
+        "Carry handle",
+        "Snap-on lid with a capped pour opening"
+      ],
+      "es": [
+        "Cubeta de plástico de 5 galones (18.9 L)",
+        "Asa para cargar",
+        "Tapa a presión con abertura de vertido con tapón"
+      ]
+    },
+    "usage": {
+      "en": [],
+      "es": []
+    },
+    "safety": {
+      "en": [
+        "Printed on the bucket: children can fall into buckets and drown. Keep children away from buckets with even a small amount of liquid.",
+        "Ask Opticlean for the product's Safety Data Sheet (SDS) and follow the label on your order."
+      ],
+      "es": [
+        "Impreso en la cubeta: los niños pueden caerse dentro de una cubeta y ahogarse. Mantén a los niños lejos de las cubetas aunque tengan poco líquido.",
+        "Pide a Opticlean la hoja de datos de seguridad (SDS) del producto y sigue la etiqueta de tu pedido."
+      ]
+    },
+    "related": [
+      "bucket-pump-dispenser",
+      "pink-5-gallon-bucket",
+      "sky-blue-5-gallon-bucket"
+    ],
+    "pending": [
+      "name",
+      "formula",
+      "scent",
+      "use",
+      "price",
+      "availability",
+      "category"
+    ],
+    "seo": {
+      "title": {
+        "en": "Orange 5-Gallon Bucket | Opticlean San Antonio",
+        "es": "Cubeta naranja de 5 galones | Opticlean San Antonio"
+      },
+      "description": {
+        "en": "Orange 5-gallon bucket of cleaning liquid from Opticlean, San Antonio, TX. Request the price and order on WhatsApp, retail or wholesale.",
+        "es": "Cubeta naranja de 5 galones con líquido de limpieza de Opticlean, San Antonio, TX. Consulta el precio y pide por WhatsApp, al menudeo o mayoreo."
+      }
+    }
+  },
+  {
+    "id": "pump",
+    "slug": "bucket-pump-dispenser",
+    "sku": null,
+    "name": {
+      "en": "Pump dispenser for buckets",
+      "es": "Bomba dispensadora para cubetas"
+    },
+    "summary": {
+      "en": "Hand pump that dispenses liquid straight from the bucket.",
+      "es": "Bomba manual para servir el líquido directo de la cubeta."
+    },
+    "description": {
+      "en": "A white hand pump with a long dip tube, shown here fitted to the pour opening of one of our 5-gallon lids. Ask us which buckets it fits and how many you need.",
+      "es": "Una bomba manual blanca con tubo largo, aquí colocada en la abertura de una de nuestras tapas de 5 galones. Pregúntanos en qué cubetas se usa y cuántas necesitas."
+    },
+    "category": "specialized-products",
+    "color": "lilac",
+    "bucketColor": null,
+    "images": [
+      {
+        "src": "/img/p-bucket-orange-pump.webp",
+        "alt": {
+          "en": "White pump dispenser fitted to the lid of an orange 5-gallon bucket",
+          "es": "Bomba dispensadora blanca colocada en la tapa de una cubeta naranja de 5 galones"
+        }
+      },
+      {
+        "src": "/img/pumps-box.webp",
+        "alt": {
+          "en": "A box of white pump dispensers with long dip tubes",
+          "es": "Una caja de bombas dispensadoras blancas con tubos largos"
+        }
+      }
+    ],
+    "variants": [
+      {
+        "id": "standard",
+        "label": null,
+        "size": null,
+        "image": 0,
+        "price": null
+      }
+    ],
+    "price": null,
+    "currency": "USD",
+    "availability": "ask",
+    "featured": true,
+    "active": true,
+    "features": {
+      "en": [
+        "Hand-operated pump",
+        "Long dip tube",
+        "Threaded collar"
+      ],
+      "es": [
+        "Bomba de accionamiento manual",
+        "Tubo largo",
+        "Rosca de ajuste"
+      ]
+    },
+    "usage": {
+      "en": [],
+      "es": []
+    },
+    "safety": {
+      "en": [],
+      "es": []
+    },
+    "related": [
+      "orange-5-gallon-bucket",
+      "green-5-gallon-bucket",
+      "pink-5-gallon-bucket"
+    ],
+    "pending": [
+      "compatibility",
+      "price",
+      "availability",
+      "dose per stroke"
+    ],
+    "seo": {
+      "title": {
+        "en": "Pump Dispenser for 5-Gallon Buckets | Opticlean",
+        "es": "Bomba dispensadora para cubetas de 5 galones | Opticlean"
+      },
+      "description": {
+        "en": "Hand pump dispenser for Opticlean 5-gallon buckets. Request the price and order on WhatsApp from San Antonio, TX.",
+        "es": "Bomba dispensadora manual para cubetas de 5 galones de Opticlean. Consulta el precio y pide por WhatsApp desde San Antonio, TX."
+      }
+    }
+  }
+]

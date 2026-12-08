@@ -1,0 +1,12 @@
+mobile-en                                  perf:92 a11y:100 best:100 seo:100 LCP 3.3 s CLS 0 TBT 30 ms
+desktop-en                                 perf:100 a11y:100 best:100 seo:100 LCP 0.7 s CLS 0 TBT 0 ms
+mobile-en-shop                             perf:94 a11y:100 best:100 seo:100 LCP 3.0 s CLS 0 TBT 20 ms
+desktop-en-shop                            perf:100 a11y:100 best:100 seo:100 LCP 0.6 s CLS 0 TBT 0 ms
+mobile-en-product-green-5-gallon-bucket    perf:95 a11y:100 best:100 seo:100 LCP 3.0 s CLS 0 TBT 20 ms
+desktop-en-product-green-5-gallon-bucket   perf:100 a11y:100 best:100 seo:100 LCP 0.6 s CLS 0 TBT 0 ms
+mobile-es                                  perf:92 a11y:100 best:100 seo:100 LCP 3.4 s CLS 0 TBT 20 ms
+desktop-es                                 perf:100 a11y:100 best:100 seo:100 LCP 0.7 s CLS 0 TBT 0 ms
+mobile-en-wholesale                        perf:96 a11y:100 best:100 seo:100 LCP 2.7 s CLS 0 TBT 20 ms
+desktop-en-wholesale                       perf:100 a11y:100 best:100 seo:100 LCP 0.7 s CLS 0 TBT 0 ms
+mobile-en-contact                          perf:97 a11y:100 best:100 seo:100 LCP 2.6 s CLS 0 TBT 20 ms
+desktop-en-contact                         perf:100 a11y:100 best:100 seo:100 LCP 0.6 s CLS 0 TBT 0 ms
