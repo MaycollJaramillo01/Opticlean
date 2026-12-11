@@ -298,19 +298,19 @@
   },
   {
     "id": "green",
-    "slug": "green-5-gallon-bucket",
+    "slug": "gain-5-gallon-bucket",
     "sku": null,
     "name": {
-      "en": "Green 5-gallon bucket",
-      "es": "Cubeta verde de 5 galones"
+      "en": "Gain 5-gallon bucket",
+      "es": "Cubeta Gain de 5 galones"
     },
     "summary": {
-      "en": "Cleaning liquid in a green 5-gallon bucket.",
-      "es": "Líquido de limpieza en cubeta verde de 5 galones."
+      "en": "Gain in a 5-gallon bucket.",
+      "es": "Gain en cubeta de 5 galones."
     },
     "description": {
-      "en": "A 5-gallon bucket from Opticlean's green line. Ask us on WhatsApp for the formula, scent and recommended use, and we'll confirm the price before you pay. We answer in English and Spanish.",
-      "es": "Una cubeta de 5 galones de la línea verde de Opticlean. Pregúntanos por WhatsApp la fórmula, el aroma y el uso recomendado, y te confirmamos el precio antes de que pagues. Atendemos en español e inglés."
+      "en": "Gain in a 5-gallon bucket. Ask us on WhatsApp for the scent and recommended use, and we'll confirm the price before you pay. We answer in English and Spanish.",
+      "es": "Gain en cubeta de 5 galones. Pregúntanos por WhatsApp el aroma y el uso recomendado, y te confirmamos el precio antes de que pagues. Atendemos en español e inglés."
     },
     "category": "laundry-care",
     "color": "green",
@@ -322,24 +322,24 @@
       {
         "src": "/img/p-bucket-green-bluelid.webp",
         "alt": {
-          "en": "Green 5-gallon bucket with a blue lid",
-          "es": "Cubeta verde de 5 galones con tapa azul"
+          "en": "Gain regular: green 5-gallon bucket with a blue lid",
+          "es": "Gain regular: cubeta verde de 5 galones con tapa azul"
         }
       },
       {
         "src": "/img/p-bucket-green.webp",
         "alt": {
-          "en": "Green 5-gallon bucket with a green lid",
-          "es": "Cubeta verde de 5 galones con tapa verde"
+          "en": "Gain with softener: green 5-gallon bucket with a green lid",
+          "es": "Gain con suavizante: cubeta verde de 5 galones con tapa verde"
         }
       }
     ],
     "variants": [
       {
-        "id": "blue-lid",
+        "id": "regular",
         "label": {
-          "en": "Blue lid",
-          "es": "Tapa azul"
+          "en": "Gain regular",
+          "es": "Gain regular"
         },
         "size": {
           "en": "5 gal (18.9 L)",
@@ -349,10 +349,10 @@
         "price": null
       },
       {
-        "id": "green-lid",
+        "id": "softener",
         "label": {
-          "en": "Green lid",
-          "es": "Tapa verde"
+          "en": "Gain with softener",
+          "es": "Gain con suavizante"
         },
         "size": {
           "en": "5 gal (18.9 L)",
@@ -399,7 +399,6 @@
       "sky-blue-5-gallon-bucket"
     ],
     "pending": [
-      "name",
       "formula",
       "scent",
       "use",
@@ -409,30 +408,34 @@
     ],
     "seo": {
       "title": {
-        "en": "Green 5-Gallon Bucket | Opticlean San Antonio",
-        "es": "Cubeta verde de 5 galones | Opticlean San Antonio"
+        "en": "Gain 5-Gallon Bucket | Opticlean San Antonio",
+        "es": "Cubeta Gain de 5 galones | Opticlean San Antonio"
       },
       "description": {
-        "en": "Green 5-gallon bucket of cleaning liquid from Opticlean, San Antonio, TX. Request the price and order on WhatsApp, retail or wholesale.",
-        "es": "Cubeta verde de 5 galones con líquido de limpieza de Opticlean, San Antonio, TX. Consulta el precio y pide por WhatsApp, al menudeo o mayoreo."
+        "en": "Gain by the 5-gallon bucket from Opticlean, San Antonio, TX. Request the price and order on WhatsApp, retail or wholesale.",
+        "es": "Gain en cubeta de 5 galones de Opticlean, San Antonio, TX. Consulta el precio y pide por WhatsApp, al menudeo o mayoreo."
       }
+    },
+    "variantNote": {
+      "en": "The lid color tells them apart: blue lid = Gain regular, green lid = Gain with softener.",
+      "es": "El color de la tapa las distingue: tapa azul = Gain regular, tapa verde = Gain con suavizante."
     }
   },
   {
     "id": "orange",
-    "slug": "orange-5-gallon-bucket",
+    "slug": "tide-5-gallon-bucket",
     "sku": null,
     "name": {
-      "en": "Orange 5-gallon bucket",
-      "es": "Cubeta naranja de 5 galones"
+      "en": "Tide 5-gallon bucket",
+      "es": "Cubeta Tide de 5 galones"
     },
     "summary": {
-      "en": "Cleaning liquid in a orange 5-gallon bucket.",
-      "es": "Líquido de limpieza en cubeta naranja de 5 galones."
+      "en": "Tide in a 5-gallon bucket.",
+      "es": "Tide en cubeta de 5 galones."
     },
     "description": {
-      "en": "A 5-gallon bucket from Opticlean's orange line. Ask us on WhatsApp for the formula, scent and recommended use, and we'll confirm the price before you pay. We answer in English and Spanish.",
-      "es": "Una cubeta de 5 galones de la línea naranja de Opticlean. Pregúntanos por WhatsApp la fórmula, el aroma y el uso recomendado, y te confirmamos el precio antes de que pagues. Atendemos en español e inglés."
+      "en": "Tide in a 5-gallon bucket. Ask us on WhatsApp for the scent and recommended use, and we'll confirm the price before you pay. We answer in English and Spanish.",
+      "es": "Tide en cubeta de 5 galones. Pregúntanos por WhatsApp el aroma y el uso recomendado, y te confirmamos el precio antes de que pagues. Atendemos en español e inglés."
     },
     "category": "laundry-care",
     "color": "orange",
@@ -498,7 +501,6 @@
       "sky-blue-5-gallon-bucket"
     ],
     "pending": [
-      "name",
       "formula",
       "scent",
       "use",
@@ -508,12 +510,12 @@
     ],
     "seo": {
       "title": {
-        "en": "Orange 5-Gallon Bucket | Opticlean San Antonio",
-        "es": "Cubeta naranja de 5 galones | Opticlean San Antonio"
+        "en": "Tide 5-Gallon Bucket | Opticlean San Antonio",
+        "es": "Cubeta Tide de 5 galones | Opticlean San Antonio"
       },
       "description": {
-        "en": "Orange 5-gallon bucket of cleaning liquid from Opticlean, San Antonio, TX. Request the price and order on WhatsApp, retail or wholesale.",
-        "es": "Cubeta naranja de 5 galones con líquido de limpieza de Opticlean, San Antonio, TX. Consulta el precio y pide por WhatsApp, al menudeo o mayoreo."
+        "en": "Tide by the 5-gallon bucket from Opticlean, San Antonio, TX. Request the price and order on WhatsApp, retail or wholesale.",
+        "es": "Tide en cubeta de 5 galones de Opticlean, San Antonio, TX. Consulta el precio y pide por WhatsApp, al menudeo o mayoreo."
       }
     }
   },
@@ -587,8 +589,8 @@
       "es": []
     },
     "related": [
-      "orange-5-gallon-bucket",
-      "green-5-gallon-bucket",
+      "tide-5-gallon-bucket",
+      "gain-5-gallon-bucket",
       "pink-5-gallon-bucket"
     ],
     "pending": [

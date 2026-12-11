@@ -3,7 +3,7 @@ import { test } from "@playwright/test";
 // Full-page captures for QA-REPORT.md. Reveal animations are forced visible so nothing is mid-fade.
 const pages = [
   ["home-en", "/en"], ["home-es", "/es"], ["shop", "/en/shop"], ["category-empty", "/en/shop/air-fresheners"],
-  ["product", "/en/product/green-5-gallon-bucket"], ["about", "/en/about"], ["wholesale", "/es/wholesale"],
+  ["product", "/en/product/gain-5-gallon-bucket"], ["about", "/en/about"], ["wholesale", "/es/wholesale"],
   ["contact", "/en/contact"], ["legal", "/en/legal/privacy"], ["404", "/en/nope"],
 ] as const;
 
@@ -20,7 +20,7 @@ for (const [name, path] of pages) {
 }
 
 test("screenshot cart drawer", async ({ page }, info) => {
-  await page.goto("/en/product/green-5-gallon-bucket");
+  await page.goto("/en/product/gain-5-gallon-bucket");
   await page.getByRole("button", { name: "Add to Cart" }).first().click();
   await page.goto("/en/product/pink-5-gallon-bucket");
   await page.getByRole("button", { name: "Add to Cart" }).first().click();

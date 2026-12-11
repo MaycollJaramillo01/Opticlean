@@ -23,19 +23,19 @@ test("home: title, hero CTAs and WhatsApp number", async ({ page }) => {
 });
 
 test("product: variant + quantity go into the WhatsApp message", async ({ page }) => {
-  await page.goto("/en/product/green-5-gallon-bucket");
-  await page.getByText("Green lid", { exact: true }).click();
+  await page.goto("/en/product/gain-5-gallon-bucket");
+  await page.getByText("Gain with softener", { exact: true }).click();
   await page.getByRole("button", { name: "Increase quantity" }).first().click();
   await page.getByRole("button", { name: "Increase quantity" }).first().click();
   const href = await page.locator(".pdp__actions a").getAttribute("href");
   const msg = waText(href);
   expect(msg).toContain("Hello Opticlean! I'm interested in placing an order.");
-  expect(msg).toContain("Product: Green 5-gallon bucket");
+  expect(msg).toContain("Product: Gain 5-gallon bucket");
   expect(msg).toContain("Size: 5 gal (18.9 L)");
-  expect(msg).toContain("Variant: Green lid");
+  expect(msg).toContain("Variant: Gain with softener");
   expect(msg).toContain("Quantity: 3");
   expect(msg).toContain("Product link: ");
-  expect(msg).toContain("/en/product/green-5-gallon-bucket");
+  expect(msg).toContain("/en/product/gain-5-gallon-bucket");
   await expect(page.locator(".pdp__actions a")).toContainText("Request Price via WhatsApp");
 });
 
@@ -48,11 +48,11 @@ test("product without variants omits the Variant line (Spanish)", async ({ page 
 });
 
 test("cart: multiple products, variants kept apart, quantities, remove, persistence", async ({ page }) => {
-  await page.goto("/en/product/green-5-gallon-bucket");
-  await page.getByRole("button", { name: "Add to Cart" }).first().click();             // blue lid ×1
-  await page.getByRole("button", { name: "Add to Cart" }).first().click();             // blue lid ×2 (merged)
-  await page.getByText("Green lid", { exact: true }).click();
-  await page.getByRole("button", { name: "Add to Cart" }).first().click();             // green lid ×1 (separate line)
+  await page.goto("/en/product/gain-5-gallon-bucket");
+  await page.getByRole("button", { name: "Add to Cart" }).first().click();             // regular ×1
+  await page.getByRole("button", { name: "Add to Cart" }).first().click();             // regular ×2 (merged)
+  await page.getByText("Gain with softener", { exact: true }).click();
+  await page.getByRole("button", { name: "Add to Cart" }).first().click();             // softener ×1 (separate line)
   await expect(page.getByRole("status").filter({ hasText: "Added to your order cart" })).toBeVisible();
   await page.goto("/en/product/bucket-pump-dispenser");
   await page.getByRole("button", { name: "Add to Cart" }).first().click();
@@ -67,7 +67,7 @@ test("cart: multiple products, variants kept apart, quantities, remove, persiste
   await drawer.getByRole("button", { name: /Remove Pump dispenser/ }).click();
   await expect(drawer.locator(".cart-line")).toHaveCount(2);
   const msg = waText(await drawer.getByRole("link", { name: /Send Order via WhatsApp/ }).getAttribute("href"));
-  expect(msg).toMatch(/^Hello Opticlean!\nI'd like information to place the following order:\n\n1\. Green 5-gallon bucket\nSize: 5 gal \(18\.9 L\)\nVariant: Blue lid\nQuantity: 2\n2\. Green 5-gallon bucket\nSize: 5 gal \(18\.9 L\)\nVariant: Green lid\nQuantity: 1\n\nTotal units: 3/);
+  expect(msg).toMatch(/^Hello Opticlean!\nI'd like information to place the following order:\n\n1\. Gain 5-gallon bucket\nSize: 5 gal \(18\.9 L\)\nVariant: Gain regular\nQuantity: 2\n2\. Gain 5-gallon bucket\nSize: 5 gal \(18\.9 L\)\nVariant: Gain with softener\nQuantity: 1\n\nTotal units: 3/);
   expect(msg).not.toMatch(/paid|confirmed purchase/i);
   await expect(drawer).toContainText("This is a request, not a purchase.");
   // the cart is not cleared after opening WhatsApp
@@ -202,7 +202,7 @@ test("no broken internal links", async ({ page, request, isMobile }) => {
 });
 
 test("accessibility (axe, WCAG 2.2 AA) on key pages", async ({ page }) => {
-  for (const path of ["/en", "/en/shop", "/en/product/green-5-gallon-bucket", "/en/wholesale", "/es/contact"]) {
+  for (const path of ["/en", "/en/shop", "/en/product/gain-5-gallon-bucket", "/en/wholesale", "/es/contact"]) {
     await page.goto(path);
     await page.evaluate(() => document.querySelectorAll("[data-reveal]").forEach((e) => e.classList.add("is-in")));
     await page.waitForTimeout(800);

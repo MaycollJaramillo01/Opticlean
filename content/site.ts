@@ -24,7 +24,7 @@ export const site = {
     facebook: "https://www.facebook.com/p/Opticleanllc-61567279105529/",
   },
   // Owner gave "Monday to Saturday, 9 p.m. to 6 p.m.": the times are inconsistent, so only the days are shown.
-  hours: { days: { en: "Monday to Saturday", es: "Lunes a sábado" }, opens: null as string | null, closes: null as string | null },
+  hours: { days: { en: "Monday–Saturday", es: "Lunes–sábado" }, opens: null as string | null, closes: null as string | null },
   yearsExperience: 6, // owner-declared
   paymentMethods: ["bank", "card", "zelle", "check", "cash"] as const,
   shippingStates: ["TX", "CA", "AZ", "NM", "LA", "FL", "GA"], // owner-mentioned markets, confirmed order by order

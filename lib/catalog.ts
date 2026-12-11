@@ -10,7 +10,7 @@ export type Product = {
   name: L10n; summary: L10n; description: L10n;
   category: string; color: ColorField; bucketColor: L10n | null;
   images: { src: string; alt: L10n }[];
-  variants: Variant[];
+  variants: Variant[]; variantNote?: L10n; // shown under the variant picker, e.g. what a lid colour means
   price: number | null; currency: "USD";
   availability: "ask" | "in_stock" | "out_of_stock";
   featured: boolean; active: boolean;

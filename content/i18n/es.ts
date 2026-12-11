@@ -41,7 +41,7 @@ const es: Dict = {
       "Opticlean vende productos líquidos de limpieza y cuidado del hogar en cubetas de 5 galones, al menudeo y al por mayor, desde San Antonio, Texas. Pide por WhatsApp en español o inglés.",
     heroTitle: "Productos de limpieza por cubeta",
     heroText:
-      "Cinco galones en cada cubeta, al menudeo y al por mayor, desde San Antonio, TX. Agrega lo que necesitas al carrito y envía el pedido por WhatsApp.",
+      "5 galones en cada cubeta, al menudeo y al por mayor, desde San Antonio, TX. Agrega lo que necesitas al carrito y envía el pedido por WhatsApp.",
     heroPrimary: "Ver productos",
     heroSecondary: "Pedir por WhatsApp",
     heroFacts: ["Cotizaciones gratis", "Inglés y español", "Menudeo y mayoreo", "Transferencia, tarjeta, Zelle, cheque o efectivo"],
@@ -66,9 +66,9 @@ const es: Dict = {
     wholesaleTitle: "¿Compras para un negocio?",
     wholesaleText:
       "Empresas de limpieza, distribuidores, tiendas, hoteles, restaurantes, oficinas y revendedores pueden pedir por cubeta o por tarima. Cuéntanos qué necesitas y cada cuánto.",
-    wholesaleFact: "Precios por volumen bajo cotización",
+    wholesaleFact: "¡Pide hoy tu cotización gratis!",
     wholesaleCta: "Solicitar cotización mayorista",
-    wholesaleForm: "O llena el formulario de cotización",
+    wholesaleForm: "Formulario de cotización",
     wholesaleAlt: "Una tarima de cubetas naranjas de 5 galones con tapa azul cielo, emplayada para envío",
     contactTitle: "Habla con Opticlean",
   },
@@ -205,8 +205,8 @@ const es: Dict = {
     ],
     howTitle: "Cómo pedir",
     how: [
-      "Elige productos en la tienda o agrégalos a tu carrito de pedido.",
-      "Envía el pedido por WhatsApp. El mensaje ya va escrito.",
+      "Elige y agrega productos de la tienda a tu carrito.",
+      "Envía el pedido por WhatsApp. El mensaje se escribirá por ti.",
       "Confirmamos disponibilidad, precio, envío y forma de pago.",
     ],
     faqTitle: "Preguntas",

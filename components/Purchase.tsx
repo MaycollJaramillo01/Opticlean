@@ -80,6 +80,7 @@ export function Purchase({ product: p, dict, lang, url, children }: { product: P
                 </label>
               ))}
             </div>
+            {p.variantNote && <p className="small muted">{p.variantNote[lang]}</p>}
           </fieldset>
         )}
         {v.size && <p><span className="muted">{dict.common.size}:</span> {v.size[lang]}</p>}

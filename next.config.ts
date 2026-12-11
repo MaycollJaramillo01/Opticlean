@@ -39,6 +39,9 @@ const config: NextConfig = {
       { source: "/products", destination: "/en/shop", permanent: true },
       { source: "/about-us", destination: "/en/about", permanent: true },
       { source: "/contact-us", destination: "/en/contact", permanent: true },
+      // Buckets renamed to their product names (2026-12-10).
+      { source: "/:lang(en|es)/product/orange-5-gallon-bucket", destination: "/:lang/product/tide-5-gallon-bucket", permanent: true },
+      { source: "/:lang(en|es)/product/green-5-gallon-bucket", destination: "/:lang/product/gain-5-gallon-bucket", permanent: true },
     ];
   },
 };

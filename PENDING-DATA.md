@@ -20,7 +20,7 @@ Everything below is either missing, inconsistent between sources, or owner-provi
 
 The only product information available was 16 WhatsApp photos. No product names, formulas, scents, prices, labels or SDS were provided, and the current website could not be reached. So:
 
-- **Product names are descriptive placeholders** taken from what the photos show: "Pink 5-gallon bucket", "Sky blue…", "Lavender…", "Green… (blue lid / green lid)", "Orange…", "Pump dispenser for buckets".
+- **Product names:** orange = "Tide 5-gallon bucket" and green = "Gain 5-gallon bucket" (blue lid = Gain regular, green lid = Gain with softener), confirmed by the owner on 2026-12-10. Pink, sky blue and lavender keep descriptive colour names until the owner knows their product names.
 - **Every price shows "Request price"** and no `Offer` is published in structured data.
 - **Category "Laundry Care" is provisional.** The hand-written labels on pallets suggest laundry products, so the five buckets sit there. The other categories from the brief (Personal Care, Kitchen & Dishwashing, General Surface Cleaning, Air Fresheners) exist but have no photographed products yet; their pages show an honest "ask on WhatsApp" state and are `noindex` until products are added.
 - The **pump** is in "Specialized Products"; its compatibility and price are unknown.
@@ -28,7 +28,7 @@ The only product information available was 16 WhatsApp photos. No product names,
 For each product please send: commercial name (EN/ES), what it is and its use, scent, sizes sold (only 5 gal confirmed: a pallet label reads "36 – 5 gallon buckets"), price per size (or "quote only"), availability, SKU if any, label photo and **Safety Data Sheet**, and any certifications. Edit `content/products.json` (see `PRODUCT-CATALOG-GUIDE.md`).
 
 ### Trademark caution
-Some pallet photos carry hand-written names of third-party brands ("Tide Downy", "Gain Oxi", "Downy"). Those photos were **not used** on the site, and no third-party brand names appear anywhere. If products are scent-alikes, describe them without the brand names (e.g. "Fresh scent") — confirm with Opticlean how they are sold. One pallet label also shows a customer's name; that photo is not used.
+Some pallet photos carry hand-written names of third-party brands ("Tide Downy", "Gain Oxi", "Downy"). Those photos were **not used** on the site. On 2026-12-10 the owner asked to name the orange and green buckets Tide and Gain: fine if the bucket holds genuine Tide/Gain product; if it is a scent-alike, the brand name should come off. If products are scent-alikes, describe them without the brand names (e.g. "Fresh scent") — confirm with Opticlean how they are sold. One pallet label also shows a customer's name; that photo is not used.
 
 ## Photos and video
 
